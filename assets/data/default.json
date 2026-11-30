@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-30T04:05:57.308Z",
+    "generated_at": "2026-11-30T15:58:11.962Z",
     "items": [
         {
             "id": "IdahoSpookySpeedsolving2026",
@@ -220,7 +220,7 @@
             ],
             "registration_opens": "2026-11-22T14:00:00.000Z",
             "registration_closes": "2026-12-02T14:00:00.000Z",
-            "spots_left": 1423
+            "spots_left": 1413
         }
     ]
 }
