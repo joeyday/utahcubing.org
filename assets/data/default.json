@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-09T22:05:49.073Z",
+    "generated_at": "2026-12-10T10:37:55.810Z",
     "items": [
         {
             "id": "UtahQuietChampionship2026",
@@ -170,7 +170,7 @@
             ],
             "registration_opens": "2026-10-17T01:00:00.000Z",
             "registration_closes": "2027-01-16T02:00:00.000Z",
-            "spots_left": 84
+            "spots_left": 83
         },
         {
             "id": "WC2027",
@@ -201,7 +201,7 @@
             ],
             "registration_opens": "2026-12-06T14:00:00.000Z",
             "registration_closes": "2026-12-16T14:00:00.000Z",
-            "spots_left": 704
+            "spots_left": 700
         }
     ]
 }
