@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-13T18:13:05.155Z",
+    "generated_at": "2026-12-14T08:08:15.818Z",
     "items": [
         {
             "id": "NewEnglandChampionship2026",
@@ -98,7 +98,7 @@
             ],
             "registration_opens": "2026-12-06T14:00:00.000Z",
             "registration_closes": "2026-12-16T14:00:00.000Z",
-            "spots_left": 676
+            "spots_left": 671
         }
     ]
 }
