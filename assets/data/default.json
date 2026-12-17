@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-17T08:43:23.063Z",
+    "generated_at": "2026-12-17T15:38:05.772Z",
     "items": [
         {
             "id": "IdahoChampionship2026",
@@ -183,7 +183,7 @@
             ],
             "registration_opens": "2026-12-20T14:00:00.000Z",
             "registration_closes": "2027-03-31T13:00:00.000Z",
-            "spots_left": 625
+            "spots_left": 376
         }
     ]
 }
