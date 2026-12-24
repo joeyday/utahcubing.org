@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-24T01:40:43.082Z",
+    "generated_at": "2026-12-24T08:19:41.433Z",
     "items": [
         {
             "id": "GANWCAOceanicFMC2026",
@@ -73,7 +73,7 @@
             ],
             "registration_opens": "2026-12-20T14:00:00.000Z",
             "registration_closes": "2026-12-20T16:14:36.000Z",
-            "spots_left": 0
+            "spots_left": 1
         }
     ]
 }

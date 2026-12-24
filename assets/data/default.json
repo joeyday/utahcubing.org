@@ -1,32 +1,6 @@
 {
-    "generated_at": "2026-12-24T01:40:41.263Z",
+    "generated_at": "2026-12-24T08:19:39.605Z",
     "items": [
-        {
-            "id": "IdahoChampionship2026",
-            "name": "Idaho Championship 2026",
-            "from": "2026-10-24",
-            "till": "2026-10-25",
-            "venue": "Courtyard by Marriott Boise West",
-            "city": "Meridian, Idaho",
-            "events": [
-                "333",
-                "222",
-                "444",
-                "555",
-                "666",
-                "777",
-                "333bf",
-                "333oh",
-                "clock",
-                "minx",
-                "pyram",
-                "skewb",
-                "sq1"
-            ],
-            "registration_opens": "2026-09-21T00:00:00.000Z",
-            "registration_closes": "2026-10-18T00:00:00.000Z",
-            "spots_left": 53
-        },
         {
             "id": "UtahMarathonChampionship2026",
             "name": "Utah Marathon Championship 2026",
@@ -183,7 +157,7 @@
             ],
             "registration_opens": "2026-12-20T14:00:00.000Z",
             "registration_closes": "2026-12-20T16:14:36.000Z",
-            "spots_left": 0
+            "spots_left": 1
         }
     ]
 }
