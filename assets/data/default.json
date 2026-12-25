@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-25T08:36:42.227Z",
+    "generated_at": "2026-12-25T16:15:13.305Z",
     "items": [
         {
             "id": "UtahMarathonChampionship2026",
@@ -157,7 +157,7 @@
             ],
             "registration_opens": "2026-12-20T14:00:00.000Z",
             "registration_closes": "2026-12-20T16:14:36.000Z",
-            "spots_left": 1
+            "spots_left": 0
         }
     ]
 }
