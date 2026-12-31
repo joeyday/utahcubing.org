@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-31T00:34:19.313Z",
+    "generated_at": "2026-12-31T07:42:23.872Z",
     "items": [
         {
             "id": "UtahMarathonChampionship2026",
@@ -126,7 +126,7 @@
             ],
             "registration_opens": "2026-10-17T01:00:00.000Z",
             "registration_closes": "2027-01-16T02:00:00.000Z",
-            "spots_left": 48
+            "spots_left": 47
         },
         {
             "id": "WC2027",
